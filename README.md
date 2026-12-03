@@ -96,7 +96,7 @@ https://github.com/wangsy116/ai-face-skill/blob/main/AI%E4%BA%BA%E7%89%A9%E7%8E%
 
 ## 现在就试试
 
-打开 WorkBuddy，在技能里搜索安装“AI虚拟人物”。
+打开 WorkBuddy，在技能里搜索安装“AI虚拟人物”，或点击链接：https://www.workbuddy.cn/share/asset?shareCode=BiIBZ764MSQYQWKO6JENju&sig=akVRcgpsqjnx8Hkp
 
 上传1-3张你喜欢的人物照片（2–3 张效果最佳），不需要提示词，直接提交。
 
